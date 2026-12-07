@@ -8,7 +8,7 @@
 
 ## ▶ 遊んでみる
 
-**https://YOUR-NAME.github.io/kazu-touch/**
+**https://fmrnzz6414.github.io/kazu-touch/**
 
 <!-- 公開後、YOUR-NAME をGitHubのユーザー名に書き換えてください -->
 
@@ -75,7 +75,7 @@ Android の Chrome、iPhone / iPad の Safari（iOS 15.4以降）、パソコン
 
 ## 関連リンク
 
-- 作品一覧（Notion）：準備中
+- 作品一覧（Notion）：https://unmarred-tailor-a76.notion.site/41e82b7a5046815d92c5caa2932b3dae
 - 高機能版：準備中
 
 ## 利用条件
@@ -87,4 +87,4 @@ Android の Chrome、iPhone / iPad の Safari（iOS 15.4以降）、パソコン
 
 ---
 
-作者：YOUR-NAME ／ ご意見・不具合報告は [Issues](../../issues) からどうぞ
+作者：fmrnzz6414 ／ ご意見・不具合報告は [Issues](../../issues) からどうぞ
