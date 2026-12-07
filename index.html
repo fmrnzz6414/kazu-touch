@@ -287,7 +287,7 @@ table.rec td,table.rec th{padding:5px 4px;border-bottom:1px solid var(--thin);te
 
 <script>
 const PROMO={url:'',label:'高機能版はこちら'};
-const VERSION='1.0.0';
+const VERSION='1.0.1';
 const STORE_KEY='kazu-touch:v1';
 const N=25;
 
@@ -320,11 +320,11 @@ const fmt=t=>t.toFixed(2);
 
 /* ---------- 保存 ---------- */
 const DEF={settings:{mode:'auto',hit:'dim',sound:true,vib:true,fx:true},stats:{best:null,plays:0,hist:[],grades:[],daily:{}},last:{kind:'free'}};
+const okTime=v=>typeof v==='number'&&Number.isFinite(v)&&v>0&&v<6000;
 let DB=load();
 function load(){try{return sanitize(JSON.parse(localStorage.getItem(STORE_KEY)||'null'))||structuredClone(DEF);}catch(e){return structuredClone(DEF);}}
 function save(){try{localStorage.setItem(STORE_KEY,JSON.stringify(DB));}catch(e){}}
 function isObj(o){return o&&typeof o==='object'&&!Array.isArray(o);}
-const okTime=v=>typeof v==='number'&&Number.isFinite(v)&&v>0&&v<6000;
 function sanitize(s){
   if(!isObj(s))return null;const out=structuredClone(DEF);
   if(isObj(s.settings)){const st=s.settings;
